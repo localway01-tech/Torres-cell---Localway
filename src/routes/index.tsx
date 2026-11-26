@@ -373,7 +373,7 @@ function Index() {
 
           {/* CTA principal preto com texto branco */}
           <CTA
-            href={wa("Olá, Torres Cell! Gostaria de falar com vocês.")}
+            href={wa("Olá Torres Cell! Gostaria de falar com vocês.")}
             className="mt-6 w-full max-w-sm text-base sm:text-lg"
           >
             <MessageCircle className="h-5 w-5" /> Fale com a Torres Cell
@@ -439,7 +439,7 @@ function Index() {
               </div>
               <CTA
                 href={wa(
-                  "Olá, Torres Cell! Gostaria de solicitar um orçamento para troca de tela com a película 3D grátis.",
+                  "Olá Torres Cell! Gostaria de solicitar um orçamento para troca de tela com a película 3D grátis.",
                 )}
                 className="mt-5 w-full shrink-0 sm:mt-0 sm:w-auto"
               >
@@ -495,7 +495,7 @@ function Index() {
               </div>
 
               <CTA
-                href={wa("Olá, Torres Cell! Gostaria de confirmar se estão atendendo agora.")}
+                href={wa("Olá Torres Cell! Gostaria de confirmar se estão atendendo agora.")}
                 variant="ghost"
                 className="text-xs sm:text-sm"
               >
@@ -622,7 +622,7 @@ function Index() {
                   <CTA
                     variant="black"
                     href={wa(
-                      `Olá, Torres Cell! Gostaria de solicitar um orçamento para ${service.name.toLowerCase()}.`,
+                      `Olá Torres Cell! Gostaria de solicitar um orçamento para ${service.name.toLowerCase()}.`,
                     )}
                     className="mt-6 w-full text-sm"
                   >
@@ -891,7 +891,7 @@ function Index() {
 
               <CTA
                 href={wa(
-                  "Olá, Torres Cell! Gostaria de consultar a disponibilidade de atendimento em domicílio para o meu bairro.",
+                  "Olá Torres Cell! Gostaria de consultar a disponibilidade de atendimento em domicílio para o meu bairro.",
                 )}
                 className="mt-6 w-full"
               >

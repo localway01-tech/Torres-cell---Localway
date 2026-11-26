@@ -4,7 +4,7 @@ export const SITE = {
   slogan: "Seu celular em boas mãos. Tecnologia, cuidado e confiança em um só lugar.",
   whatsappNumber: "5585984137001",
   whatsappFormatted: "(85) 98413-7001",
-  defaultMessage: "Olá, Torres Cell! Vim pelo site.",
+  defaultMessage: "Olá Torres Cell! Vim pelo site.",
   instagram: "https://www.instagram.com/torres_cell_0/",
   googleReview: "https://search.google.com/local/writereview?placeid=ChIJnQ6LDtNJxwcRNg098V5g_hY",
   mapsRoute:
@@ -32,4 +32,5 @@ export const SITE = {
 export const waLink = (
   message: string = SITE.defaultMessage,
   phone: string = SITE.whatsappNumber,
-) => `https://wa.me/${phone.replace(/\D/g, "")}?text=${encodeURIComponent(message)}`;
+) =>
+  `https://wa.me/${phone.replace(/\D/g, "")}?text=${encodeURIComponent(message.replace(/,/g, ""))}`;
